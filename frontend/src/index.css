@@ -1,0 +1,45 @@
+@import 'leaflet/dist/leaflet.css';
+@import './styles/scrapbook.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-dark-brown: #211B17;
+    --color-walnut-brown: #654B38;
+    --color-vintage-gold: #B69A73;
+    --color-old-paper: #E6D7BB;
+    --color-cream: #F4EBDD;
+    --color-sepia: #A67C52;
+    --color-muted-olive: #77745A;
+    --color-text-dark: #30271F;
+    --color-text-light: #F4EBDD;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #211B17;
+    color: #30271F;
+    font-family: 'Lora', Georgia, serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #211B17;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
